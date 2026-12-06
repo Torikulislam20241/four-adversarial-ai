@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local data, outputs, and temporary files (kept locally, never pushed)
+results/**
+!results/
+!results/ai_vs_ai/
+!results/ai_vs_ai/.gitkeep
+!results/human_vs_ai/
+!results/human_vs_ai/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+report/
+tmp/
+*.tmp
+*.bak
+*.docx
+*.zip

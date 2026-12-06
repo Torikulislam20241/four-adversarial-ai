@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "connect-four-ai"
+version = "0.1.0"
+description = "Connect Four adversarial search engine using minimax, alpha-beta pruning, and heuristic evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+snapshots = ["pillow>=10.0"]
+
+[project.scripts]
+connect-four-ai = "connect_four_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
